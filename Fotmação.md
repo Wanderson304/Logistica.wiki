@@ -7,7 +7,7 @@
 [Como fazer postagem de múltiplos volumes | Melhor envio | ](https://www.youtube.com/watch?v=EqFzcbsKAtg) <br>
 [Como enviar uma encomenda do ZERO? Tutorial completo no Melhor Envio](https://www.youtube.com/watch?v=ZqZtxMwhoHs) <br>
 
-[Como enviar uma encomenda do ZERO? Tutorial completo no Melhor Envio](https://www.youtube.com/watch?v=Zo-HAT9In1o&t=3037s) - [[BASE]] <br>
+[Como enviar uma encomenda do ZERO? Tutorial completo no Melhor Envio](https://www.youtube.com/watch?v=ZqZtxMwhoHs&t=2s) - [[BASE]] <br>
 [ENVIEI UMA ENCOMENDA NA PRÁTICA E MOSTREI TUDO 📦 *com desconto*](https://www.youtube.com/watch?v=Zo-HAT9In1o&t=3037s) - [[BASE]] <br>
 [Como rastrear encomendas dos Correios](https://www.youtube.com/watch?v=8ljgRpsYbEc) - [[BASE]] <br>
 
