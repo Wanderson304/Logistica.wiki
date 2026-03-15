@@ -26,6 +26,7 @@ _**Wordpress**_
 
 [Aprenda a Integrar Melhor Envio no WooCommerce | Tutorial Definitivo](https://www.youtube.com/watch?v=q6iaTFy_5Ds) - [[BASE]] <br>
 [Como Configurar MELHOR ENVIO no WooCommerce [Frete + Barato, + Transportadoras, Etiqueta de Envio]](https://www.youtube.com/watch?v=vcAvlntxObk) - [[BASE]] <br>
+[Como configurar Frete com MELHOR ENVIO em 2026](https://www.youtube.com/watch?v=h59AGm1NidY&t=1s) <br>
 
 _**Ifinitpay**_
 
