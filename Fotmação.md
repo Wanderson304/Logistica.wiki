@@ -7,7 +7,11 @@
 [Como fazer postagem de múltiplos volumes | Melhor envio | ](https://www.youtube.com/watch?v=EqFzcbsKAtg) <br>
 [Como enviar uma encomenda do ZERO? Tutorial completo no Melhor Envio](https://www.youtube.com/watch?v=ZqZtxMwhoHs) <br>
 
-[Passo a Passo como imprimir etiqueta e declaração do MELHOR ENVIO │ Com impressora térmica](https://www.youtube.com/watch?v=YohrcJ_pO7Q) - [[BASE] <br>
+[Como enviar uma encomenda do ZERO? Tutorial completo no Melhor Envio](https://www.youtube.com/watch?v=Zo-HAT9In1o&t=3037s) - [[BASE]] <br>
+[ENVIEI UMA ENCOMENDA NA PRÁTICA E MOSTREI TUDO 📦 *com desconto*](https://www.youtube.com/watch?v=Zo-HAT9In1o&t=3037s) - [[BASE]] <br>
+[Como rastrear encomendas dos Correios](https://www.youtube.com/watch?v=8ljgRpsYbEc) - [[BASE]] <br>
+
+[Passo a Passo como imprimir etiqueta e declaração do MELHOR ENVIO │ Com impressora térmica](https://www.youtube.com/watch?v=YohrcJ_pO7Q) - [[BASE]] <br>
 [Como calcular frete no Melhor Envio: Guia completo para gerar etiquetas](https://www.youtube.com/watch?v=y6hLk_-vhao) <br>
 [Como configurar Frete com MELHOR ENVIO em 2026](https://www.youtube.com/watch?v=h59AGm1NidY) <br>
 [Os Correios entregam no SÁBADO, DOMINGO E FERIADOS? Descubra o horário de funcionamento!](https://www.youtube.com/watch?v=_NAFYZhk2KE&list=PL7uADU8u4q7lHD97KKwjR6OThBZbcqflz) <br>
