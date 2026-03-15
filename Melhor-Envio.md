@@ -1,5 +1,7 @@
 **Melhor Envio**
 
+Associado a [Wordpress/Integrações](https://github.com/Wanderson304/Desenvolvimento-Web-Wordpress/wiki/03-%E2%80%90-Integra%C3%A7%C3%B5es) ,br>
+
 [MELHOR ENVIO na LOJA INTEGRADA em 2024](https://www.youtube.com/watch?v=QBYmVb2ox6s&list=PLCJdMsIcsAQpWJjGKDA5d0v5VjkVdfDYD) <br>
 [Como Calcular Frete e Enviar Produtos por Correios e Transportadoras](https://www.youtube.com/watch?v=0IdtWHIv3_c) <br>
 [Como fazer a etiqueta de envios com frete mais barato usando o melhor envio](https://www.youtube.com/watch?v=9rMAiFguLJQ) <br>
