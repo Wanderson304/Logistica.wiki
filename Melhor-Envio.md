@@ -17,3 +17,8 @@
 [Cadastre suas embalagens e facilite as cotações das etiquetas de frete no Melhor Envio](https://www.youtube.com/watch?v=AisriKmCeRs&list=PL7uADU8u4q7moQpIwQJfolDvkrJ9-uAxi) <br>
 [Conhecendo a Calculadora de Fretes do Melhor Envio](https://www.youtube.com/watch?v=7TXP6mZKJR8&list=PL7uADU8u4q7my3xOgDYQsvg0_xEpWZcb6) <br>
 [Meu Envio: tudo sobre o envio de EMBALAGEM](https://www.youtube.com/watch?v=KMs3U0Zl_Dc&list=PL7uADU8u4q7klU-jzeKskcHqLz8CEJjDc) <br>
+
+**Integrações**
+
+[WordPress (WooCommerce)](https://centraldeajuda.melhorenvio.com.br/hc/pt-br/articles/31220461846164-Manual-de-integra%C3%A7%C3%A3o-plataforma-WordPress-WooCommerce) <br>
+[Ifinipay](https://www.youtube.com/watch?v=nedvEUTD4G0) <br>
