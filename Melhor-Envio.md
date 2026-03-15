@@ -24,8 +24,8 @@ _**Ifinipay**_
 
 [Manual - WordPress (WooCommerce)](https://centraldeajuda.melhorenvio.com.br/hc/pt-br/articles/31220461846164-Manual-de-integra%C3%A7%C3%A3o-plataforma-WordPress-WooCommerce) <br>
 
-[Aprenda a Integrar Melhor Envio no WooCommerce | Tutorial Definitivo](https://www.youtube.com/watch?v=q6iaTFy_5Ds) <br>
-[Como Configurar MELHOR ENVIO no WooCommerce [Frete + Barato, + Transportadoras, Etiqueta de Envio]](https://www.youtube.com/watch?v=vcAvlntxObk) <br>
+[Aprenda a Integrar Melhor Envio no WooCommerce | Tutorial Definitivo](https://www.youtube.com/watch?v=q6iaTFy_5Ds) - [[BASE]] <br>
+[Como Configurar MELHOR ENVIO no WooCommerce [Frete + Barato, + Transportadoras, Etiqueta de Envio]](https://www.youtube.com/watch?v=vcAvlntxObk) - [[BASE]] <br>
 
 _**Ifinipay**_
 
