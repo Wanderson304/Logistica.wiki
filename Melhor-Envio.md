@@ -14,7 +14,7 @@ Associado a [Wordpress/Integrações](https://github.com/Wanderson304/Desenvolvi
 
 [Passo a Passo como imprimir etiqueta e declaração do MELHOR ENVIO │ Com impressora térmica](https://www.youtube.com/watch?v=YohrcJ_pO7Q) - [[BASE]] <br>
 [Como calcular frete no Melhor Envio: Guia completo para gerar etiquetas](https://www.youtube.com/watch?v=y6hLk_-vhao) <br>
-[Como configurar Frete com MELHOR ENVIO em 2026](https://www.youtube.com/watch?v=h59AGm1NidY) <br>
+[Como configurar Frete com MELHOR ENVIO em 2026](https://www.youtube.com/watch?v=h59AGm1NidY) - [[BASE]] <br>
 [Os Correios entregam no SÁBADO, DOMINGO E FERIADOS? Descubra o horário de funcionamento!](https://www.youtube.com/watch?v=_NAFYZhk2KE&list=PL7uADU8u4q7lHD97KKwjR6OThBZbcqflz) <br>
 [Cadastre suas embalagens e facilite as cotações das etiquetas de frete no Melhor Envio](https://www.youtube.com/watch?v=AisriKmCeRs&list=PL7uADU8u4q7moQpIwQJfolDvkrJ9-uAxi) <br>
 [Conhecendo a Calculadora de Fretes do Melhor Envio](https://www.youtube.com/watch?v=7TXP6mZKJR8&list=PL7uADU8u4q7my3xOgDYQsvg0_xEpWZcb6) <br>
